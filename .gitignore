@@ -1,0 +1,23 @@
+# ---- Slicer output (print from the .3mf projects instead) ----
+*.gcode
+*.bgcode
+
+# Generated exports (publish them in GitHub Releases instead)
+*.step
+*.stp
+*.stl
+!01_Hardware/01_3D_Model/3D-Printing/**/*.stl
+!01_Hardware/01_3D_Model/Assets/*.stl
+
+# ---- Blender ----
+*.blend1
+*.blend2
+
+# ---- Full-resolution renders (web-optimized copies live in docs/images) ----
+01_Hardware/01_3D_Model/Renders/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
